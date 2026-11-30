@@ -31,6 +31,52 @@
           "releaseDate": "2026-11-30"
         }
       }
+    },
+    "tunnel-spawn-range": {
+      "versions": {
+        "0.2.53": {
+          "updateType": [
+            "improvement"
+          ],
+          "summary": "Eine separate Angriffs-Range mit 10 Feldern wurde ergänzt.",
+          "changes": [
+            "Neue Auswahlmöglichkeit für eine 10-Felder-Angriffs-Range ergänzt.",
+            "Die Angriffs-Range wird unabhängig von der Farbe des jeweiligen Kartenpunkts immer mit roten Linien dargestellt.",
+            "Die transparente rote Flächenfüllung lässt sich über die vorhandene Checkbox für die transparente Range-Füllung steuern."
+          ],
+          "releaseDate": "2026-11-30"
+        },
+        "0.2.54": {
+          "updateType": [
+            "bugfix",
+            "improvement"
+          ],
+          "summary": "Die Auswahlregeln für Tunnel-, U-Waffen- und Angriffs-Range wurden korrigiert.",
+          "changes": [
+            "Die Tunnel-Range ist exklusiv und kann nur allein aktiviert werden.",
+            "Die U-Waffen-Range kann unabhängig allein aktiviert werden.",
+            "Die Angriffs-Range kann unabhängig allein aktiviert werden.",
+            "U-Waffen-Range und Angriffs-Range können gleichzeitig aktiviert und gemeinsam angezeigt werden.",
+            "Wird die Tunnel-Range aktiviert, werden die beiden anderen Range-Modi deaktiviert."
+          ],
+          "releaseDate": "2026-11-30"
+        },
+        "0.2.55": {
+          "updateType": [
+            "improvement"
+          ],
+          "summary": "Die Beschriftungen der Script-Oberfläche wurden redaktionell angepasst.",
+          "changes": [
+            "Die Überschrift wurde in „Tunnel Spawn & Range Skript“ geändert.",
+            "Der Button „Tunnel direkt auf Karte setzen“ heißt jetzt „Zentrierung direkt auf Karte setzen“.",
+            "Der Hinweistext im aktiven Karten-Auswahlmodus wurde entsprechend angepasst.",
+            "Die neuen Beschriftungen wurden in Deutsch, Englisch, Spanisch und Französisch übernommen."
+          ],
+          "releaseDate": "2026-11-30"
+        }
+      }
     }
   }
 }
+
+
