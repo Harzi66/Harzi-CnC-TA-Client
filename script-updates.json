@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "scripts": {
+    "ghostfinder-he": {
+      "versions": {
+        "2.0.19": {
+          "updateType": [
+            "improvement"
+          ],
+          "summary": "Verbesserung der Darstellung der Basismarker und OFF-Anzeige.",
+          "changes": [
+            "Der blaue Basiskreis wird jetzt vollständig deckend dargestellt.",
+            "Der weiße Rand des Basiskreises bleibt erhalten.",
+            "Die OFF-Anzeige besitzt einen vollständig deckenden schwarzen Hintergrund.",
+            "Positionierung und Zoomverhalten bleiben wie in Version 2.0.17 erhalten."
+          ],
+          "releaseDate": "2026-11-30"
+        }
+      }
+    }
+  }
+}
