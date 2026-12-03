@@ -1,192 +1,115 @@
+        },
+        "0.2.68": {
+          "updateType": [
+            "bugfix"
+          ],
+          "summary": "Der Ansichtswechsel wurde angepasst, damit eine in Kompakt eingeklappte Basenliste in Ausführlich geöffnet erscheint.",
+          "changes": [
+            "Beim Wechsel in die ausführliche Ansicht soll die Basenliste geöffnet dargestellt werden.",
+            "Der Einklappzustand der Kompaktansicht soll beim Zurückwechseln erhalten bleiben."
+          ],
+          "releaseDate": "2026-12-02"
+        },
+        "0.2.69": {
+          "updateType": [
+            "bugfix"
+          ],
+          "summary": "Die Aktualisierung der Basenliste und der Schaltflächen beim Ansichtswechsel wurde korrigiert.",
+          "changes": [
+            "Beim Wechsel zu Ausführlich wird die Basenliste geöffnet und die Checkbox-Auswahl angezeigt.",
+            "Die Schaltfläche erhält in der ausführlichen Ansicht wieder ihre Funktion zur Kartenausblendung.",
+            "Beim Zurückwechseln zu Kompakt wird der vorherige Einklappzustand wiederhergestellt.",
+            "Die Auswahl der Basen bleibt beim Ansichtswechsel erhalten."
+          ],
+          "releaseDate": "2026-12-02"
+        },
+        "0.2.70": {
+          "updateType": [
+            "improvement"
+          ],
+          "summary": "Die Auswahl zwischen Kompakt und Ausführlich wurde optisch hervorgehoben.",
+          "changes": [
+            "Die Ansichtssteuerung erhielt einen eigenen hervorgehobenen Rahmen.",
+            "Die Beschriftung „ANSICHT“ wurde deutlicher platziert.",
+            "Das Dropdown nutzt die verfügbare Breite und erhielt eine besser lesbare Darstellung."
+          ],
+          "releaseDate": "2026-12-02"
+        },
+        "0.2.71": {
+          "updateType": [
+            "improvement"
+          ],
+          "summary": "In der ausführlichen Ansicht kann jeder Tunnelbereich separat eingeklappt werden.",
+          "changes": [
+            "Neben den Tunnelkoordinaten wurde ein eigener Einklapp-Schalter ergänzt.",
+            "Beim Einklappen bleiben Tunnelkoordinaten und Schalter sichtbar.",
+            "Auslastung, Durchschnittswerte und Basenliste können je Tunnelbereich ausgeblendet und wieder eingeblendet werden.",
+            "Jeder Tunnelbereich lässt sich unabhängig steuern."
+          ],
+          "releaseDate": "2026-12-02"
+        },
+        "0.2.72": {
+          "updateType": [
+            "improvement"
+          ],
+          "summary": "Der separate Einklapp-Schalter für Tunnelbereiche wurde auch in der Kompaktansicht umgesetzt.",
+          "changes": [
+            "Der Einklapp-Schalter neben den Tunnelkoordinaten funktioniert nun in beiden Ansichtsmodi.",
+            "Beim Einklappen bleiben Tunnelkoordinaten und Schalter sichtbar.",
+            "Der bisherige separate Button zum Einklappen der Basenanzeige in Kompakt entfällt.",
+            "Die Kartenausblendung bleibt unabhängig von der Einklappfunktion."
+          ],
+          "releaseDate": "2026-12-02"
+        },
+        "0.2.73": {
+          "updateType": [
+            "improvement",
+            "bugfix"
+          ],
+          "summary": "Die Fensterposition bleibt beim Wechsel zwischen Kompakt und Ausführlich erhalten.",
+          "changes": [
+            "Der Ansichtswechsel verändert die Fensterposition nicht mehr automatisch.",
+            "Die ausführliche Auswertung wird seitlich angedockt, sofern ausreichend Platz vorhanden ist.",
+            "Wenn rechts nicht genügend Platz vorhanden ist, wird die Auswertung links angedockt.",
+            "Ein automatisches Andocken unterhalb des Bedienfensters wurde entfernt."
+          ],
+          "releaseDate": "2026-12-02"
+        }
+      }
     },
-    "tunnel-spawn-range": {
+    "raidhelper-he": {
       "versions": {
-        "0.2.53": {
+        "0.3.9": {
           "updateType": [
-            "improvement"
-          ],
-          "summary": "Eine separate Angriffs-Range mit 10 Feldern wurde ergänzt.",
-          "changes": [
-            "Neue Auswahlmöglichkeit für eine 10-Felder-Angriffs-Range ergänzt.",
-            "Die Angriffs-Range wird unabhängig von der Farbe des jeweiligen Kartenpunkts immer mit roten Linien dargestellt.",
-            "Die transparente rote Flächenfüllung lässt sich über die vorhandene Checkbox für die transparente Range-Füllung steuern."
-          ],
-          "releaseDate": "2026-11-30"
-        },
-        "0.2.54": {
-          "updateType": [
-            "bugfix",
-            "improvement"
-          ],
-          "summary": "Die Auswahlregeln für Tunnel-, U-Waffen- und Angriffs-Range wurden korrigiert.",
-          "changes": [
-            "Die Tunnel-Range ist exklusiv und kann nur allein aktiviert werden.",
-            "Die U-Waffen-Range kann unabhängig allein aktiviert werden.",
-            "Die Angriffs-Range kann unabhängig allein aktiviert werden.",
-            "U-Waffen-Range und Angriffs-Range können gleichzeitig aktiviert und gemeinsam angezeigt werden.",
-            "Wird die Tunnel-Range aktiviert, werden die beiden anderen Range-Modi deaktiviert."
-          ],
-          "releaseDate": "2026-11-30"
-        },
-        "0.2.55": {
-          "updateType": [
-            "improvement"
-          ],
-          "summary": "Die Beschriftungen der Script-Oberfläche wurden redaktionell angepasst.",
-          "changes": [
-            "Die Überschrift wurde in „Tunnel Spawn & Range Skript“ geändert.",
-            "Der Button „Tunnel direkt auf Karte setzen“ heißt jetzt „Zentrierung direkt auf Karte setzen“.",
-            "Der Hinweistext im aktiven Karten-Auswahlmodus wurde entsprechend angepasst.",
-            "Die neuen Beschriftungen wurden in Deutsch, Englisch, Spanisch und Französisch übernommen."
-          ],
-          "releaseDate": "2026-11-30"
-        },
-        "0.2.56": {
-          "updateType": [
-            "improvement"
-          ],
-          "summary": "Die Durchschnitts-OFF wird über alle Basen im 4-Felder-Aktivierungsbereich berechnet.",
-          "changes": [
-            "Für die Durchschnittsberechnung werden nicht mehr nur die fünf höchsten aktivierenden OFF-Werte herangezogen.",
-            "Alle Basen im 4-Felder-Aktivierungsbereich mit bekanntem OFF-Wert fließen in die Durchschnittsberechnung ein.",
-            "Die Durchschnittsanzeige erfolgt mit zwei Nachkommastellen.",
-            "Die Aktivierungs- und Auslastungsberechnung bleibt unverändert."
-          ],
-          "releaseDate": "2026-12-02"
-        },
-        "0.2.57": {
-          "updateType": [
-            "improvement"
-          ],
-          "summary": "Eine umschaltbare kompakte und ausführliche Ansicht wurde ergänzt.",
-          "changes": [
-            "Neues Ansichts-Dropdown mit den Modi „Kompakt“ und „Ausführlich“ ergänzt.",
-            "In der ausführlichen Ansicht wird die POI- und OFF-Auswertung rechts neben dem Bedienfenster angedockt.",
-            "Die Schriftgröße und Abstände der ausführlichen Auswertung wurden vergrößert.",
-            "Die Basenliste soll möglichst ohne eigenen Scrollbalken dargestellt werden.",
-            "Die gewählte Ansicht wird gespeichert."
-          ],
-          "releaseDate": "2026-12-02"
-        },
-        "0.2.58": {
-          "updateType": [
-            "improvement"
-          ],
-          "summary": "Die Breite des ausführlichen Auswertungsfensters wurde reduziert.",
-          "changes": [
-            "Die maximale Breite des rechten Auswertungsfensters wurde auf 760 Pixel begrenzt.",
-            "Die größere Schrift und die Darstellung der Basenliste bleiben erhalten."
-          ],
-          "releaseDate": "2026-12-02"
-        },
-        "0.2.59": {
-          "updateType": [
-            "improvement"
-          ],
-          "summary": "Zwei getrennte Durchschnitts-OFF-Werte wurden eingeführt und das Auswertungsfenster weiter verkleinert.",
-          "changes": [
-            "„Ø OFF aktivierend“ berechnet den Durchschnitt aller Basen im 4-Felder-Bereich, deren OFF die Aktivierungsschwelle erreicht.",
-            "„Ø OFF alle Basen“ berechnet den Durchschnitt aller Basen im 4-Felder-Bereich mit bekanntem OFF-Wert, unabhängig von der Aktivierungsschwelle.",
-            "Beide Durchschnittswerte werden mit zwei Nachkommastellen angezeigt.",
-            "Die maximale Breite des ausführlichen Auswertungsfensters wurde von 760 auf 380 Pixel reduziert."
-          ],
-          "releaseDate": "2026-12-02"
-        },
-        "0.2.60": {
-          "updateType": [
-            "improvement"
-          ],
-          "summary": "Die Basenliste erhielt Checkboxen zur gezielten Kartenausblendung.",
-          "changes": [
-            "Vor jeder Basis wurde eine Checkbox zur Auswahl ergänzt.",
-            "Ausgewählte Basen können über eine Schaltfläche auf der Karte ausgeblendet und wieder eingeblendet werden.",
-            "Die Basenliste bleibt nach der Kartenausblendung sichtbar."
-          ],
-          "releaseDate": "2026-12-02"
-        },
-        "0.2.61": {
-          "updateType": [
+            "improvement",
             "bugfix"
           ],
-          "summary": "Ein Fehler in der Tabellenstruktur der ausführlichen Ansicht wurde behoben.",
+          "summary": "Die Ausblendung von Region-Städten wurde verbessert und die aktive eigene Stadt wird geschützt.",
           "changes": [
-            "Die fehlende vierte Tabellenspalte für die Checkboxen wurde ergänzt.",
-            "Damit wird der Zugriff auf die Tabellenspalten in der ausführlichen Ansicht abgesichert."
+            "Region-Städte werden beim Filtern zusammen mit ihrem Namen ausgeblendet.",
+            "Die ursprüngliche Darstellung und Sichtbarkeit der ausgeblendeten Städte wird beim Wiederherstellen korrekt zurückgesetzt.",
+            "Die aktive eigene Stadt im Zentrum des Filterradius bleibt unabhängig von den gewählten Filteroptionen immer sichtbar."
           ],
-          "releaseDate": "2026-12-02"
-        },
-        "0.2.62": {
-          "updateType": [
-            "bugfix",
-            "improvement"
-          ],
-          "summary": "Die Kartenausblendung wurde auf eine reversible Darstellungsmethode umgestellt.",
-          "changes": [
-            "Die bisherige Entfernung der Kartenobjekte aus dem Regionsektor wurde verworfen.",
-            "Die Ausblendung verwendet nun HideInfos() und setzt die Grafik-Deckkraft auf null.",
-            "Der ursprüngliche Darstellungszustand wird gespeichert und beim Wiederherstellen zurückgesetzt.",
-            "Die Wiederherstellung verwendet ShowInfos() und die gespeicherte ursprüngliche Deckkraft."
-          ],
-          "releaseDate": "2026-12-02"
-        },
-        "0.2.63": {
+          "releaseDate": "2026-12-01"
+        }
+      }
+    },
+    "real-poi-bonus-he": {
+      "versions": {
+        "1.5.3": {
           "updateType": [
             "improvement"
           ],
-          "summary": "Die Basenliste in der ausführlichen Ansicht wurde kompakter gestaltet.",
+          "summary": "Die POI-Statusanzeige wurde kompakter und übersichtlicher gestaltet.",
           "changes": [
-            "Die Schriftgröße bleibt erhalten.",
-            "Zeilenabstände und Innenabstände der Baseneinträge wurden reduziert.",
-            "Abstände im Tabellenkopf und zur Überschrift wurden verkleinert.",
-            "Die Spaltenbreiten wurden angepasst, um unnötige Zeilenumbrüche zu reduzieren."
+            "Die Rang-Aufstiegs- und Rangabstiegsprognosen lassen sich über einen eigenen Button ein- und ausklappen.",
+            "Die Meldung zum voraussichtlich unveränderten Rang bleibt dauerhaft direkt unter dem Allianzrang sichtbar.",
+            "Die Liste der eigenen POIs dieses Typs lässt sich separat ein- und ausklappen.",
+            "Beide Detailbereiche sind standardmäßig eingeklappt."
           ],
-          "releaseDate": "2026-12-02"
-        },
-        "0.2.64": {
-          "updateType": [
-            "improvement"
-          ],
-          "summary": "Die Bedienung zum Einklappen der Basenliste und zur Kartenausblendung wurde getrennt.",
-          "changes": [
-            "Die bisherige Schaltfläche zum Einklappen der Basenliste wurde umbenannt.",
-            "Eine zusätzliche Schaltfläche zur Kartenausblendung wurde unterhalb der Ansichts-Auswahl ergänzt.",
-            "Checkboxen zur Basenauswahl wurden auch in der Kompaktansicht vorgesehen."
-          ],
-          "releaseDate": "2026-12-02"
-        },
-        "0.2.65": {
-          "updateType": [
-            "bugfix"
-          ],
-          "summary": "Die Funktionen der Schaltflächen wurden zwischen Kompakt- und ausführlicher Ansicht getrennt.",
-          "changes": [
-            "Die ausführliche Ansicht behält ihre bisherige Schaltfläche zur Kartenausblendung.",
-            "Die zusätzliche Schaltfläche zur Kartenausblendung ist auf die Kompaktansicht begrenzt.",
-            "Die Schaltfläche innerhalb der kompakten Basenanzeige dient ausschließlich zum Ein- und Ausklappen der Basenliste."
-          ],
-          "releaseDate": "2026-12-02"
-        },
-        "0.2.66": {
-          "updateType": [
-            "improvement"
-          ],
-          "summary": "Die Beschriftung der Kartenausblendung wird abhängig vom Zustand angepasst.",
-          "changes": [
-            "Bei sichtbaren ausgewählten Basen lautet die Beschriftung „Ausgewählte Basen – Ausblenden“.",
-            "Sind alle ausgewählten Basen ausgeblendet, lautet die Beschriftung „Ausgewählte Basen – Einblenden“.",
-            "Die zustandsabhängige Beschriftung gilt für die entsprechende Schaltfläche in beiden Ansichtsmodi."
-          ],
-          "releaseDate": "2026-12-02"
-        },
-        "0.2.67": {
-          "updateType": [
-            "improvement"
-          ],
-          "summary": "Ein dritter Durchschnittswert berücksichtigt die nach der Auswahl verbleibenden OFF-Basen.",
-          "changes": [
-            "Neue Anzeige „Ø OFF nach Ausblenden“ ergänzt.",
-            "Für diesen Wert werden die per Checkbox ausgewählten Basen aus der Berechnung herausgerechnet.",
-            "Der Durchschnitt umfasst die verbleibenden Basen im 4-Felder-Bereich mit bekanntem OFF-Wert, unabhängig von der Aktivierungsschwelle.",
-            "Der Wert wird in Kompakt und Ausführlich angezeigt und bei Änderungen der Checkbox-Auswahl aktualisiert."
-          ],
-          "releaseDate": "2026-12-02"
+          "releaseDate": "2026-12-03"
+        }
+      }
+    }
+  }
+}
