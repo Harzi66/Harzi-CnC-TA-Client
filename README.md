@@ -4,6 +4,12 @@ Offizielle Download- und Updatequelle für den **Harzi-CnC-TA-Client**.
 
 Dieses öffentliche Repository stellt ausschließlich die veröffentlichten Windows-Installationspakete und Release-Informationen bereit. Der vollständige Client-Quellcode wird hier nicht abgelegt.
 
+## Lizenz
+
+Die eigenen Bestandteile des Harzi-CnC-TA-Client – insbesondere von Harzi / Harzi66 erstellter Client-Code, eigene Funktionen, Oberflächenelemente, Gestaltung und Dokumentation – unterliegen der [Harzi Free Use License](LICENSE). Nicht-kommerzielle Nutzung ist kostenlos gestattet. Jede kommerzielle Nutzung bedarf der vorherigen ausdrücklichen schriftlichen Erlaubnis von Harzi / Harzi66.
+
+Im Client enthaltene Scripts, Bibliotheken, Frameworks und sonstige Fremdkomponenten sind ausdrücklich ausgenommen. Für sie gelten ausschließlich die jeweiligen ursprünglichen Lizenzen und Urheberrechtshinweise. Die Harzi Free Use License schränkt diese Rechte nicht ein.
+
 ## Releases veröffentlichen
 
 Für jede stabile Version wird ein GitHub-Release angelegt:
